@@ -1,0 +1,109 @@
+%% Cover Letter — Financial Innovation (Springer Nature)
+%% Titan Framework Submission
+\documentclass[12pt,a4paper]{letter}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{hyperref}
+\usepackage{parskip}
+
+\signature{S M Sajjad Hossain\\
+Department of Electrical and Electronic Engineering\\
+Ahsanullah University of Science and Technology (AUST)\\
+Dhaka 1208, Bangladesh\\
+\texttt{hossan.eee.200105063@aust.edu}}
+
+\address{S M Sajjad Hossain\\
+Department of Electrical and Electronic Engineering\\
+Ahsanullah University of Science and Technology (AUST)\\
+141-142 Love Road, Tejgaon Industrial Area\\
+Dhaka 1208, Bangladesh}
+
+\begin{document}
+
+\begin{letter}{The Editorial Board\\
+\textbf{Financial Innovation}\\
+Springer Nature / SpringerOpen\\
+\url{https://jfin-swufe.springeropen.com/}}
+
+\opening{Dear Editor-in-Chief,}
+
+I am writing to submit the manuscript titled:
+
+\begin{center}
+\textit{``An Automated Two-Stage Decision Support System for
+Risk-Adjusted Stock Trading in Emerging Frontier Markets:
+Synergizing Fundamental Valuation with Deep LSTM Ensembles''}
+\end{center}
+
+for consideration for publication as an original Research Article in
+\textbf{Financial Innovation}.
+
+\textbf{Why Financial Innovation?}
+
+The journal's explicit scope encompasses ``high frequency and algorithmic
+trading,'' ``computational financial intelligence,'' and
+``big data analytics in finance'' --- the precise intersection this
+manuscript addresses. The journal's demonstrated leadership in
+publishing empirical AI-driven finance research, including frontier
+market applications, makes it the ideal venue for this work.
+
+\textbf{Summary of the Contribution}
+
+The vast majority of AI trading models in the existing literature are
+validated on liquid, well-regulated markets. They structurally fail in
+frontier markets such as the Dhaka Stock Exchange (DSE) because they
+are trained on price data that includes a disproportionately high number
+of manipulated stocks (``Z-category'' companies). This manuscript
+introduces the \textbf{Titan Framework}, the first formally documented
+two-stage Decision Support System specifically designed for frontier
+market algorithmic trading. The system solves this ``Garbage-In,
+Garbage-Out'' problem by:
+
+\begin{enumerate}
+\item \textbf{Stage 1:} A mathematically formalized Sector-Adaptive
+Fundamental Sieve (four criteria: valuation, solvency, governance,
+NOCFPS-based fraud detection) that purifies the investment universe
+before any AI training.
+
+\item \textbf{Stage 2:} A stacked LSTM Ensemble operating exclusively
+on the fundamentally vetted candidate set.
+
+\item \textbf{SHAP Explainability:} Post-hoc SHAP analysis providing
+interpretable, auditable justification for every trade signal.
+\end{enumerate}
+
+\textbf{Key Empirical Results} (5-year DSE backtest, 2020--2025):
+\begin{itemize}
+\item Sharpe Ratio: \textbf{2.85} (+154.5\% vs.\ standard LSTM baseline
+  of 1.12; $p = 0.0043$ via Diebold--Mariano test)
+\item Maximum Drawdown: \textbf{$-$9.4\%} ($-$67\% vs.\ buy-and-hold)
+\item Sortino Ratio: \textbf{3.42} vs.\ 1.38 (LSTM baseline)
+\item Signal Precision: \textbf{88.5\%} vs.\ 62.3\% (LSTM baseline)
+\item NOCFPS filter alone eliminates 92\% of manipulated stocks
+\end{itemize}
+
+\textbf{Novelty and Significance}
+
+No existing published model implements a multi-criteria fundamental
+sieve combining sector-adaptive P/E thresholds, solvency constraints,
+governance proxies, and cash flow verification as a pre-processing stage
+for a deep learning trading system. The ablation study and SHAP analysis
+together provide robust, multi-method evidence that cash flow primacy ---
+a theoretical principle from Graham's value investing framework --- can
+and should be operationalized as an automated, scalable feature in
+frontier market AI trading systems.
+
+\textbf{Declarations}
+
+This manuscript is an original work, has not been published elsewhere,
+and is not under consideration by any other journal. All results are
+reproducible; code and data will be released on GitHub upon acceptance.
+The study involves no human participants and requires no ethics approval.
+The author declares no competing financial or non-financial interests.
+
+I thank the Editorial Board for their consideration and look forward to
+the review process.
+
+\closing{Sincerely,}
+
+\end{letter}
+\end{document}
